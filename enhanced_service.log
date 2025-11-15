@@ -1,0 +1,22 @@
+ERROR ❌ Error writing to /Users/thomascooney/Library/Application Support/Ultralytics/settings.json: [Errno 1] Operation not permitted: '/Users/thomascooney/Library/Application Support/Ultralytics/settings.json'
+ERROR ❌ Error writing to /Users/thomascooney/Library/Application Support/Ultralytics/persistent_cache.json: [Errno 1] Operation not permitted: '/Users/thomascooney/Library/Application Support/Ultralytics/persistent_cache.json'
+INFO:     Started server process [9400]
+INFO:     Waiting for application startup.
+INFO:yolo_detection_service_enhanced:🔄 Attempting to load model: /Users/thomascooney/Desktop/vista-admin/python-backend/yolo11n.pt
+INFO:yolo_detection_service_enhanced:✅ Successfully loaded model: yolo11n.pt
+INFO:yolo_detection_service_enhanced:🚀 Enhanced YOLOv11 Detection Service with ByteTrack started successfully at 2025-10-05 20:34:07
+INFO:yolo_detection_service_enhanced:🎯 Zone-based counting: ✅ Enabled
+INFO:yolo_detection_service_enhanced:🏃 Object tracking: ✅ ByteTrack
+INFO:yolo_detection_service_enhanced:🌐 API endpoint: http://127.0.0.1:8001
+INFO:yolo_detection_service_enhanced:📋 Available endpoints:
+INFO:yolo_detection_service_enhanced:   • GET  /health - Service health check
+INFO:yolo_detection_service_enhanced:   • POST /detect - Single frame detection
+INFO:yolo_detection_service_enhanced:   • POST /zones/update - Configure door zones
+INFO:yolo_detection_service_enhanced:   • GET  /occupancy - Current occupancy status
+INFO:yolo_detection_service_enhanced:🔍 Ready to detect people entering door zones!
+INFO:yolo_detection_service_enhanced:🚀 Enhanced YOLOv11 Detection Service with ByteTrack started successfully
+INFO:     Application startup complete.
+ERROR:    [Errno 1] error while attempting to bind on address ('127.0.0.1', 8001): [errno 1] operation not permitted
+INFO:     Waiting for application shutdown.
+INFO:yolo_detection_service_enhanced:🧹 Enhanced YOLOv11 Detection Service shutting down
+INFO:     Application shutdown complete.
