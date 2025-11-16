@@ -1195,10 +1195,13 @@ async def stream_heartbeat(request: HeartbeatRequest):
     return {"status": "success", "stream_id": request.stream_id}
 
 if __name__ == "__main__":
+    import os
+    port = int(os.getenv("PORT", "8001"))  # Use Render's assigned PORT when deployed
+
     uvicorn.run(
         "yolo_detection_service_enhanced:app",
-        host="127.0.0.1",
-        port=8001,
+        host="0.0.0.0",   # MUST be 0.0.0.0 on Render
+        port=port,        # MUST use Render's $PORT
         reload=False,
         access_log=True
     )
